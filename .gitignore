@@ -1,0 +1,46 @@
+# Java
+*.class
+*.log
+*.jar
+*.war
+*.ear
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+application-dev.yml
+application-prod.yml
+*.key
+*.pem
+
+# Logs
+logs/
+*.log
+
+# Docker
+*.pid
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# Spring Boot
+spring-boot-devtools.properties
+
+# Others
+*.tmp
+*.swp
+*.swo
