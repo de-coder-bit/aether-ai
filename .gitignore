@@ -44,3 +44,6 @@ spring-boot-devtools.properties
 *.tmp
 *.swp
 *.swo
+.env
+run.log
+target/

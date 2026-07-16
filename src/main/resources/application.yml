@@ -14,15 +14,19 @@ spring:
       ddl-auto: update
     open-in-view: false
   ai:
-    openai:
-      api-key: ${OPENAI_API_KEY}
-      chat:
-        options:
-          model: gpt-4o
-          temperature: 0.2
-      embedding:
-        options:
-          model: text-embedding-3-small   # 1536-dim -> Pinecone index must match
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY}
+        chat:
+          options:
+            model: gemini-2.0-flash
+            temperature: 0.2
+        embedding:
+          api-key: ${GEMINI_API_KEY}
+          text:
+            options:
+              model: gemini-embedding-001
+
     vectorstore:
       pinecone:
         api-key: ${PINECONE_API_KEY}
